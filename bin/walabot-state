@@ -1,0 +1,126 @@
+#!/usr/bin/env bash
+# walabot-state — regenerate the concierge's broad context in one call.
+#
+# The concierge does not remember the repo. It runs this, reads ~40 lines, and
+# dispatches. Nothing here is a summary of a summary: every line is read from
+# git, from gh, or from the device, at the moment you ask.
+#
+#   bin/walabot-state            repo + fixtures + hardware, no network
+#   bin/walabot-state --online   also open issues, grouped by milestone
+#   bin/walabot-state --json     machine-readable, for a subagent brief
+set -uo pipefail
+
+ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+cd "$ROOT" || exit 1
+ONLINE=0
+JSON=0
+for arg in "$@"; do
+  case "$arg" in
+    --online) ONLINE=1 ;;
+    --json) JSON=1; ONLINE=1 ;;
+    -h|--help) sed -n '2,11p' "$0"; exit 0 ;;
+  esac
+done
+
+have() { command -v "$1" >/dev/null 2>&1; }
+
+branch=$(git rev-parse --abbrev-ref HEAD 2>/dev/null || echo "no-git")
+head=$(git rev-parse --short HEAD 2>/dev/null || echo "none")
+dirty=$(git status --porcelain 2>/dev/null | wc -l | tr -d ' ')
+ahead=$(git rev-list --count '@{u}..HEAD' 2>/dev/null || echo 0)
+commits=$(git log -5 --pretty='%h %ad %s' --date=short 2>/dev/null)
+
+device_present() {
+  if have lsusb && lsusb 2>/dev/null | grep -qiE '2c9c[:/]1000'; then
+    echo "present (2c9c:1000)"
+  elif have system_profiler && system_profiler SPUSBDataType 2>/dev/null | grep -qi walabot; then
+    echo "present (macOS)"
+  else
+    echo "absent"
+  fi
+}
+
+if [ "$JSON" = 1 ]; then
+  WALABOT_BRANCH="$branch" WALABOT_HEAD="$head" WALABOT_DIRTY="$dirty" \
+  WALABOT_AHEAD="$ahead" WALABOT_COMMITS="$commits" \
+  WALABOT_DEVICE="$(device_present)" python3 - <<'PY'
+import json, os, subprocess
+def env(k, d=""): return os.environ.get(k, d)
+try:
+    url = subprocess.run(["git", "remote", "get-url", "origin"], capture_output=True, text=True, timeout=5).stdout.strip()
+    repo_name = os.path.basename(url).removesuffix(".git") or os.path.basename(os.getcwd())
+except Exception:
+    repo_name = os.path.basename(os.getcwd())
+out = {
+    "repo": repo_name,
+    "branch": env("WALABOT_BRANCH"), "head": env("WALABOT_HEAD"),
+    "dirty_files": int(env("WALABOT_DIRTY", "0") or 0),
+    "unpushed": int(env("WALABOT_AHEAD", "0") or 0),
+    "recent_commits": env("WALABOT_COMMITS").splitlines(),
+    "walabot_device": env("WALABOT_DEVICE"),
+    "fixtures": sorted(os.listdir("fixtures")) if os.path.isdir("fixtures") else [],
+    "issues": [],
+}
+try:
+    raw = subprocess.run(
+        ["gh", "issue", "list", "--repo", "packysauce/walabot-rs", "--state", "open",
+         "--limit", "60", "--json", "number,title,labels"],
+        capture_output=True, text=True, timeout=25).stdout
+    for issue in json.loads(raw or "[]"):
+        labels = [l["name"] for l in issue["labels"]]
+        out["issues"].append({
+            "number": issue["number"], "title": issue["title"],
+            "milestone": next((l for l in labels if l[:2] in ("m0","m1","m2","m3","m4","m5")), None),
+            "needs_rockem": "needs-rockem" in labels,
+            "needs_oracle": "needs-oracle" in labels,
+        })
+except Exception as exc:
+    out["issues_error"] = str(exc)
+print(json.dumps(out, indent=2))
+PY
+  exit 0
+fi
+
+echo "== walabot-rs ================================================="
+echo "branch $branch @ $head   dirty=$dirty  unpushed=$ahead"
+echo
+echo "last commits"
+echo "$commits" | sed 's/^/  /'
+echo
+echo "fixtures/  (the four oracle artifacts — docs/plan.md)"
+if [ -d fixtures ]; then
+  find fixtures -maxdepth 1 -type f -exec basename {} \; 2>/dev/null | sort | sed 's/^/  /'
+  printf '  (%s files at top level)\n' "$(find fixtures -maxdepth 1 -type f 2>/dev/null | wc -l | tr -d ' ')"
+else
+  echo "  fixtures/ does not exist yet — M0 has not landed"
+fi
+echo
+echo "walabot device on this host: $(device_present)"
+echo
+
+if [ "$ONLINE" = 1 ]; then
+  echo "open issues"
+  if have gh; then
+    gh issue list --repo packysauce/walabot-rs --state open --limit 60 \
+      --json number,title,labels \
+      --jq '.[] | "  #\(.number)\t\(.title)\t[\([.labels[].name]|join(","))]"' 2>/dev/null \
+      || echo "  gh failed (auth or network)"
+  else
+    echo "  gh not installed here"
+  fi
+  echo
+fi
+
+echo "gates  (a milestone is not done without one)"
+cat <<'GATES'
+  M0.1 profile named from globals.db; every endpoint listed
+  M0.2 every bulk transfer attributed to the API call before it
+  M0.3 four artifacts in fixtures/, from one described scene
+  M1   replay byte-identical; hardware frame sizes match the capture
+  M2   >0.99 complex correlation per pair vs the vendor .mat
+  M3   slice parity with GetRawImageSlice
+  M4   a walking person reads as motion, at frame rate
+GATES
+echo
+echo "order    M0.1 -> M0.2 -> M0.3 -> M1 -> M2 -> M3 -> M4   (M5 independent)"
+echo "on-box   M0.1 M0.2 M0.3 M4 (+ one run for M1)    off-box   M1 M2 M3"
