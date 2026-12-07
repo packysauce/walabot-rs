@@ -55,3 +55,41 @@ The naive carve was wrong because the single SQLite magic is **the statically-li
 library's own header constant**, not an embedded database. `globals.db` is an installed data file,
 not packed into the blob. Its schema is reconstructible from the blob's embedded SQL; its data is
 recoverable only from a real install (or device), which is the remaining `needs-rockem` step.
+
+---
+
+## UPDATE — the SDK was found (2026-12-07)
+
+The `.deb` was located in a third-party repo: **`jonmendenhall/walabotRCCar`**, file
+`walabot-maker.deb`, 9,827,184 bytes,
+sha256 `f372e0c162ad8237678ae060c81933f2685e29fc99167c5804b730d6ab43dec0`.
+Package `walabot-maker 1.2.0`, `Architecture: armhf`, `Depends: g++ (>= 4.8)`.
+
+That supersedes the "not recovered" verdict above. What the package actually ships:
+
+| path | what it is |
+| --- | --- |
+| `var/lib/walabot/DB/globals.db` | device registry: `VIDPIDList = 2C9C:1000;16E9:0701`, 9 instrument templates |
+| `var/lib/walabot/DB/v*.db` | **one DB per instrument** — vMaker03/15/18 (+EU/JP), vDIY (+EU), 19 tables each with real rows |
+| `usr/lib/libWalabotAPI.so` | 15 MB, ARM 32-bit, **not stripped** — 63,160 symbols, 19k unique demangled, 57 exported `Walabot_*` |
+| `usr/lib/libusb-1.0.so`, `libQt5Core.so.5` | vendored deps |
+| `etc/udev/rules.d/50-walabot-permission.rules` | the udev rule |
+| `usr/share/walabot/python/WalabotAPI-1.2.0.tar.gz` | the Python binding |
+
+Committed here: `fixtures/inventory/db/*.db` (the config space, 816 KB) and
+`fixtures/inventory/raw/libWalabotAPI.symbols.txt.gz` (demangled symbol table). The 15 MB
+`.so` and the 9.8 MB `.deb` are **not** committed — re-fetch from the URL above and verify the
+sha256.
+
+Two consequences worth more than the rows:
+
+1. **`Vayyar::Recording::RecorderSim` exists** in the symbol table — the library can record
+   *without hardware*. A possible route to exercising the pipeline on a laptop.
+2. The symbol table is a **complete C++ API**: `Recorder::GetPhasors(SlotId, AntennaPair)`,
+   `GetRawSignals(SlotId, PortPair)`, `PortAntennaMapper::AddPorts/AddAntennas`,
+   `PhasorLoaderConfig::Mode`, `PhasorFileFormat`,
+   `OctopusRxLineupCommand::CalcDigitalLineUpGain(SamplingParams&)`. That is the spec the
+   Rust crates are being written against.
+
+Caveat: this build is **armhf**, so it runs on a Pi but not on rockem's x86_64 host as-is.
+Reading symbols works anywhere; executing `RecorderSim` needs an arm container or an x86 build.
