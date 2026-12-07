@@ -1,2 +1,8 @@
 sdk/
 walabot/target
+/target/
+*.so
+*.o
+walabot-spy.jsonl
+tools/libusb-spy/test/spy-test.jsonl
+tools/libusb-spy/test/test-spy
