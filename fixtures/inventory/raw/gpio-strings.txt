@@ -1,0 +1,189 @@
+# Gpio / port-mapping / functional-name strings, WalabotAPI.dll
+0x5c78c0	OctopusPortMappingTable
+0x5c7938	GpioHWAddress::BuildGpioHwAddress
+0x5c7960	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Core\vCore\vCore.Shared\GpioHWAddress.cpp
+0x5c79c8	PinNumber
+0x5c7ad8	0P@
+0x5c7af0	@H=
+0x5c7b00	GpioMappingTable
+0x5c7b20	 (GpioFunctionalName TEXT, HWAddress TEXT, InitValue TEXT, InitDirection TEXT, PRIMARY KEY (GpioFunctionalName))
+0x5c7b98	 WHERE GpioFunctionalName = @k0
+0x5c7bc0	 SET HWAddress = @c0, InitValue = @c1, InitDirection = @c2 WHERE GpioFunctionalName = @k0
+0x5c7c20	 VALUES(@v0, @v1, @v2, @v3)
+0x5c7df0	`wB
+0x5c7df8	GpioFunctionalName
+0x5c7e10	class passable_ptr<class ILFunction> __cdecl LedOnCommand::Initialize(void)
+0x5c7e60	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Core\vCore\vCore.Shared\LedOnCommand.cpp
+0x5c8080	class passable_ptr<class ILFunction> __cdecl SetPortStateCommand::Set(class Context &,class std::vector<int,class std::allocator<int> > &,class std::vector<enum PortState,class std::allocator<enum PortState> > &,class std::vector<enum Vayyar::RFSource,class std::allocator<enum Vayyar::RFSource> > &)
+0x5c81b0	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Core\vCore\vCore.Shared\SetPortStateCommand.cpp
+0x5c8220	SetPortStateCommand::Set
+0x5c8240	class passable_ptr<class ILFunction> __cdecl SetPortStateCommand::Initialize(void)
+0x5c83e0	`!C
+0x5c83e8	` C
+0x5c8400	class passable_ptr<class ILFunction> __cdecl TuneFrequencyCommand::ClosePLLs(class Context &)
+0x5c8460	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Core\vCore\vCore.Shared\TuneFrequencyCommand.cpp
+0x5c84d0	OctopusAnalogSynthModuleName
+0x5c84f0	class passable_ptr<class ILFunction> __cdecl TuneFrequencyCommand::Initialize(void)
+0x5c8550	class passable_ptr<class ILFunction> __cdecl TuneFrequencyCommand::TuneFrequency(class Context &,double,class std::vector<int,class std::allocator<int> > &,enum Vayyar::RFSource,bool)
+0x5c8610	class passable_ptr<class ILFunction> __cdecl TuneFrequencyCommand::TuneDeltaFrequency(class Context &,double,class std::vector<int,class std::allocator<int> > &,enum Vayyar::RFSource,bool)
+0x5c87d8	`#C
+0x5c8808	 'C
+0x5c8818	 )C
+0x5c8828	0&C
+0x5c8830	class passable_ptr<class ILFunction> __cdecl NewTuneFrequencyCommand::ClosePLLs(class Context &)
+0x5c88a0	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Core\vCore\vCore.Shared\NewTuneFrequencyCommand.cpp
+0x5c8914	Synth1
+0x5c891c	Synth2
+0x5c8930	class passable_ptr<class ILFunction> __cdecl NewTuneFrequencyCommand::Initialize(void)
+0x5c8990	class passable_ptr<class ILFunction> __cdecl NewTuneFrequencyCommand::TuneFrequency(class Context &,double,class std::vector<int,class std::allocator<int> > &,enum Vayyar::RFSource,bool)
+0x5c8a50	class passable_ptr<class ILFunction> __cdecl NewTuneFrequencyCommand::TuneDeltaFrequency(class Context &,double,class std::vector<int,class std::allocator<int> > &,enum Vayyar::RFSource,bool)
+0x5c8c08	P*C
+0x5c8c18	`,C
+0x5c8c20	`wB
+0x5c8c30	class passable_ptr<class ILFunction> __cdecl OctopusInitCommand::InitializeOctopus(void)
+0x5c8c90	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Core\vCore\vCore.Shared\OctopusInitCommand.cpp
+0x5c8d00	class passable_ptr<class ILFunction> __cdecl OctopusInitCommand::InitializeGpio(void)
+0x5c8d60	class passable_ptr<class ILFunction> __cdecl OctopusInitCommand::Initialize(void)
+0x5c8db8	ChipPrefix
+0x5c8dc4	Gpio
+0x5c8f10	@7C
+0x5c8f30	class passable_ptr<class ILFunction> __cdecl MultiBandTuneFrequencyCommand::TuneFrequency(class Context &,double,class std::vector<int,class std::allocator<int> > &,enum Vayyar::RFSource,bool)
+0x5c9000	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Core\vCore\vCore.Shared\MultiBandTuneFrequencyCommand.cpp
+0x5c9078	MultiBandTuneFrequencyCommand::TuneFrequency
+0x5c90b0	class passable_ptr<class ILFunction> __cdecl MultiBandTuneFrequencyCommand::TuneDeltaFrequency(class Context &,double,class std::vector<int,class std::allocator<int> > &,enum Vayyar::RFSource,bool)
+0x5c9178	MultiBandTuneFrequencyCommand::TuneDeltaFrequency
+0x5c91b0	class passable_ptr<class ILFunction> __cdecl MultiBandTuneFrequencyCommand::Initialize(void)
+0x5c9210	class passable_ptr<class ILFunction> __cdecl MultiBandTuneFrequencyCommand::ClosePLLs(class Context &)
+0x5c9278	MultiBandTuneFrequencyCommand::AcquireModelResources
+0x5c93f8	PKC
+0x5c9410	class passable_ptr<class ILFunction> __cdecl CombinedTuneFrequencyCommand::ClosePLLs(class Context &)
+0x5c9480	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Core\vCore\vCore.Shared\CombinedTuneFrequencyCommand.cpp
+0x5c9500	class passable_ptr<class ILFunction> __cdecl CombinedTuneFrequencyCommand::TuneFrequency(class Context &,double,class std::vector<int,class std::allocator<int> > &,enum Vayyar::RFSource,bool)
+0x5c95c0	class passable_ptr<class ILFunction> __cdecl CombinedTuneFrequencyCommand::TuneDeltaFrequency(class Context &,double,class std::vector<int,class std::allocator<int> > &,enum Vayyar::RFSource,bool)
+0x5c9690	class passable_ptr<class ILFunction> __cdecl CombinedTuneFrequencyCommand::Initialize(void)
+0x5c96f0	RFSource1Synth
+0x5c9700	RFSource2Synth
+0x5c9710	CombinedTuneFrequencyCommand::AcquireModelResources
+0x5c9748	TuneWaitTime
+0x5c9758	TuneDeltaWaitTime
+0x5c9858	pOC
+0x5c9880	OctopusDigitalSynthModule::OctopusDigitalSynthModule
+0x5c98c0	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Core\vCore\vCore.Shared\OctopusDigitalSynthModule.cpp
+0x5c9940	class passable_ptr<class ILFunction> __cdecl OctopusDigitalSynthModule::SetLoFrequency(double,bool *,bool)
+0x5c99b0	class passable_ptr<class ILFunction> __cdecl OctopusDigitalSynthModule::IsLocked(class ILParamShort &)
+0x5c9b78	@^C
+0x5c9ba0	PostInitDelayInUs
+0x5c9bb8	SynRFOEGpioName
+0x5c9bc8	ChipEnableGpioNumber
+0x5c9be0	ClockGpioNumber
+0x5c9bf0	DataOutGpioNumber
+0x5c9c08	DataInGpioNumber
+0x5c9c20	ClockWaitTimeHighInCycles
+0x5c9c40	ClockWaitTimeLowInCycles
+0x5c9c60	ClockWaitTimeRecoveryInCycles
+0x5c9c80	StReg9
+0x5c9c88	StReg8
+0x5c9c90	StReg7
+0x5c9c98	StReg6
+0x5c9ca0	StReg5
+0x5c9ca8	StReg4
+0x5c9cb0	StReg3
+0x5c9cb8	StReg2
+0x5c9cc0	StReg1
+0x5c9cc8	StReg0
+0x5c9cd0	St0_N
+0x5c9cd8	St0_PFD_DEF
+0x5c9ce8	St0_CP_SEL
+0x5c9cf8	St1_FRAC
+0x5c9d08	St1_RF1_DIV_SEL
+0x5c9d18	St1_RF1_OUT_PD
+0x5c9d28	St1_DBR
+0x5c9d30	St2_MOD
+0x5c9d38	St2_RF2_DIV_SEL
+0x5c9d48	St2_RF2_OUT_PD
+0x5c9d58	St2_DBR
+0x5c9d60	St3_R
+0x5c9d68	St3_REF_PATH_SEL
+0x5c9d80	St3_PFD_DEL_MODE
+0x5c9d98	St3_DNSPLIT_EN
+0x5c9da8	St3_CP_LEAK_DIR
+0x5c9db8	St3_CP_LEAK
+0x5c9dc8	St3_CP_LEAK_x2
+0x5c9dd8	St3_PD
+0x5c9de0	St3_DBR
+0x5c9de8	St4_LD_COUNT
+0x5c9df8	St4_LD_PREC
+0x5c9e08	St4_LD_ACTIVELOW
+0x5c9e20	St4_MUTE_LOCK_EN
+0x5c9e38	St4_REF_BUFF_MODE
+0x5c9e50	St4_PFD_POL
+0x5c9e60	St4_KVCO_COMP_DIS
+0x5c9e78	St4_CP_SUPPLY_MODE
+0x5c9e90	St4_PLL_MUX_DIV
+0x5c9ea0	St4_VCO_AMP
+0x5c9eb0	St4_EXT_VCO_EN
+0x5c9ec0	St4_VCO_2V5_MODE
+0x5c9ed8	St4_RF_OUT_PWR
+0x5c9ee8	St5_REF_BUFF_LP
+0x5c9ef8	St5_PLL_MUX_LP
+0x5c9f08	St5_RF_DIV_MUXOUT_LP
+0x5c9f20	St5_RF_DIV64_LP
+0x5c9f30	St5_RF_DIV32_LP
+0x5c9f40	St5_RF_DIV16_LP
+0x5c9f50	St5_RF_DIV8_LP
+0x5c9f60	St5_RF_DIV4_LP
+0x5c9f70	St5_RF_DIV2_LP
+0x5c9f80	St5_VCO_MUX_LP
+0x5c9f90	St5_VCO_BUFF_LP
+0x5c9fa0	St6_CAL_DIV
+0x5c9fb0	St6_CAL_ACC_EN
+0x5c9fc0	St6_PRCHG_DEL
+0x5c9fd0	St6_CAL_TEMP_COMP
+0x5c9fe8	St6_VCO_WORD
+0x5c9ff8	St6_VCO_SEL
+0x5ca008	St6_MAN_CALB_EN
+0x5ca018	St6_DSM_CLK_DISABLE
+0x5ca030	St6_DSM_ORDER
+0x5ca040	St6_CP_DN_OFF
+0x5ca050	St6_CP_UP_OFF
+0x5ca060	St6_DITHERING
+0x5ca070	St7_FSTLCK_CNT
+0x5ca080	St7_CP_SEL_FL
+0x5ca090	St7_FSTLCK_EN
+0x5ca0a0	St7_CYCLE_SLIP_EN
+0x5ca0b8	St7_REGDIG_OCP_DIS
+0x5ca0d0	St7_LD_SDO_SEL
+0x5ca0e0	St7_SPI_DATA_OUT_DISABLE
+0x5ca100	St7_LD_SDO_MODE
+0x5ca110	St7_LD_SDO_tristate
+0x5ca128	St8_REG_VCO_4V5_VOUT
+0x5ca140	St8_REG_VCO_4V5_PD
+0x5ca158	St8_REG_VCO_VOUT
+0x5ca170	St8_REG_VCO_PD
+0x5ca180	St8_REG_RF_VOUT
+0x5ca190	St8_REG_RF_PD
+0x5ca1a0	St8_REG_REF_VOUT
+0x5ca1b8	St8_REG_REF_PD
+0x5ca1c8	St8_REG_DIG_VOUT
+0x5ca1e0	St8_REG_DIG_PD
+0x5ca1f0	St8_REG_OCP_DIS
+0x5ca200	St8_PD_RF2_DISABLE
+0x5ca220	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Core\vCore\vCore.Shared\ExternalSynthSTModule.cpp
+0x5ca290	class passable_ptr<class ILFunction> __cdecl ExternalSynthSTModule::Initialize(void)
+0x5ca2e8	ExternalSynthSTModule::CalculateExtSynthParams
+0x5ca320	class passable_ptr<class ILFunction> __cdecl ExternalSynthSTModule::SetLoFrequency(double,bool *,bool)
+0x5ca390	class passable_ptr<class ILFunction> __cdecl ExternalSynthSTModule::ExtSetRFBandForExternal(enum Vayyar::RFSource)
+0x5ca410	class passable_ptr<class ILFunction> __cdecl ExternalSynthSTModule::IsLocked(class ILParamShort &)
+0x5ca485	pG@
+0x5ca48d	pW@
+0x5ca495	pg@
+0x5ca49d	pw@
+0x5ca5f8	OctopusDigitalSynthModuleName
+0x5ca618	OctopusInternalSynthModule::AcquireModelResources
+0x5ca650	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Core\vCore\vCore.Shared\OctopusInternalSynthModule.cpp
+0x5ca6d0	class passable_ptr<class ILFunction> __cdecl OctopusInternalSynthModule::Initialize(void)
+0x5ca730	class passable_ptr<class ILFunction> __cdecl OctopusInternalSynthModule::SetLoFrequency(double,bool *,bool)
+0x5ca7a0	class passable_ptr<class ILFunction> __cdecl OctopusInternalSynthModule::IsLocked(class ILParamShort &)
+0x5ca920	class passable_ptr<class ILFunction> __cdecl SPDTSwitchModule::Initialize(void)
+0x5ca970	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Core\vCore\vCore.Shared\SPDTSwitchModule.cpp
+0x5ca9e0	OctoGpioHWModule

@@ -1,0 +1,692 @@
+# PLL/biases/LOgen register-field strings, WalabotAPI.dll
+0x5b8600	enableIqCalibration
+0x5b8618	PllFlags
+0x5b8628	isPll0CalibDone
+0x5b8638	isPll1CalibDone
+0x5b8648	selCap_pll0
+0x5b8658	selCap_pll1
+0x5b8664	result
+0x5b8670	skipCalibrationResult
+0x5b8688	lockdet_pll0
+0x5b8698	lockdet_pll1
+0x5b86a8	RFSource
+0x5b86b8	SynthMode
+0x5b86c8	RF1.BIAS1_CFG0_BIAS_CTRL0
+0x5b86e8	RF2.BIAS0_CFG0_BIAS_CTRL0
+0x5b8708	RF2.BIAS0_CFG0_BIAS_CTRL1
+0x5b8728	RF1.BIAS1_CFG0_BIAS_CTRL1
+0x5b8748	RF1.BIAS1_CFG0_LONET_BIAS
+0x5b8768	RF2.BIAS0_CFG0_LONET_BIAS
+0x5b8788	RF1.LOGEN_RF1RF2_DAC_REF
+0x5b87a8	RF1.LOGEN_RF1RF2_LPF_CFG
+0x5b87c8	RF1.PLL1_CFG0_PLL_CFG0
+0x5b87e0	RF2.PLL0_CFG0_PLL_CFG0
+0x5b87f8	RF2.PLL0_CFG1_PLL_CFG1
+0x5b8810	RF1.PLL1_CFG1_PLL_CFG1
+0x5b8828	RF1.PLL1_CFG1_PLL_VCOCAL
+0x5b8848	RF2.PLL0_CFG1_PLL_VCOCAL
+0x5b8870	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::InitializeParametersFromOctopusInitTable(void)
+0x5b88f0	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Core\vCore\vCore.Shared\OctopusAnalogSynthModule.cpp
+0x5b8970	OctopusAnalogSynthModule::InitializeParametersFromOctopusInitTable
+0x5b89c0	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::SetIqValues(double)
+0x5b8a20	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::Initialize(void)
+0x5b8a80	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::SetLoFrequency(double,bool *,bool)
+0x5b8af0	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::SetDCIandDCQregisters(double)
+0x5b8b60	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::int_synth_rf_frequencyPlanLookup(double,double,enum Vayyar::RFBand,enum Vayyar::RFBand,double,bool,bool,bool)
+0x5b8c18	OctopusAnalogSynthModule::int_synth_rf_frequencyPlanLookup
+0x5b8c60	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::ExtSetLogenParameters(bool,bool,enum Vayyar::RFBand,enum Vayyar::RFBand,int,int)
+0x5b8d00	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::ExtSetLDOVoltage(bool,bool,int,int)
+0x5b8d70	SetLdoVoltPerSubband
+0x5b8d88	OctopusAnalogSynthModule::ExtSetLDOVoltage
+0x5b8dc0	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::ExtSetPllRegisters(int,bool,int,bool,int,int,int,int)
+0x5b8e40	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::ExtPllAcquiringLock(bool,bool,int,int)
+0x5b8eb0	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::IsLocked(class ILParamShort &)
+0x5b8f18	OctopusAnalogSynthModule::IsLocked
+0x5b8f40	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::Sub_TunePll_AutoCal_Conditional(int,int)
+0x5b8fb0	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::Sub_TunePll_ReadAndVerifyCapacitors(void)
+0x5b9030	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::VerifyBounds(class ILParamShort &,int,int)
+0x5b90b0	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::Sub_CalibDone_Set_by_CapReg(void)
+0x5b9120	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::Sub_Run_Chosen_Recalibration(bool,bool,int,int)
+0x5b91a0	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::Sub_Run_Chosen_Recalibration_IfCalNotDone(bool,bool,int,int)
+0x5b9230	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::Sub_TestOkToSkipRecalibration(void)
+0x5b92a0	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::Sub_RecalAlternativeLDOVolt(bool,bool,int,int)
+0x5b9320	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::Sub_CalibDone_OR_by_Lockdet_AND_CapReg(void)
+0x5b93a0	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::Func_checkRobustLockDet(void)
+0x5b9408	Func_TunePLL_CalibrationOverrideScheme_TryAllCaps
+0x5b9440	OctopusAnalogSynthModule::Func_TunePLL_CalibrationOverrideScheme_TryAllCaps
+0x5b9490	Func_TunePLL_CalibrationOverrideScheme_PlusMinusOne
+0x5b94d0	OctopusAnalogSynthModule::Func_TunePLL_CalibrationOverrideScheme_PlusMinusOne
+0x5b9520	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::SetDC_I(int,int)
+0x5b9580	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::SetDC_Q(int,int)
+0x5b9820	DeviceProtocol::MemRead
+0x5b9840	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Core\vCore\vCore.Shared\ProtocolBase.cpp
+0x5b98a8	DeviceProtocol::SetGpioDirection
+0x5b98d0	DeviceProtocol::SetGpioValue
+0x5b9a48	Bad sweep index type in compiled code file: 
+0x5b9a78	ISweepIndex::Deserialize
+0x5b9aa0	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Core\vCore\vCore.Shared\RecordObject.cpp
+0x5b9d10	`wB
+0x5b9d38	 )>
+0x5b9d60	 0>
+0x5b9d80	`)>
+0x5b9d88	curr loMHz: %lf. ncoMHz: %lf
+0x5b9da8	InternalTuneFrequencyCommand::CalculateFreqNcoLo
+0x5b9de0	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Core\vCore\vCore.Shared\InternalTuneFrequencyCommand.cpp
+0x5b9e60	class passable_ptr<class ILFunction> __cdecl InternalTuneFrequencyCommand::TuneFrequency(class Context &,double,class std::vector<int,class std::allocator<int> > &,enum Vayyar::RFSource,bool)
+0x5b9f20	InternalTuneFrequencyCommand::TuneFrequency
+0x5b9f50	class passable_ptr<class ILFunction> __cdecl InternalTuneFrequencyCommand::ReadLockIndicatorToParamMem(double)
+0x5b9fc0	class passable_ptr<class ILFunction> __cdecl InternalTuneFrequencyCommand::ClosePLLs(class Context &)
+0x5ba030	class passable_ptr<class ILFunction> __cdecl InternalTuneFrequencyCommand::TuneDeltaFrequency(class Context &,double,class std::vector<int,class std::allocator<int> > &,enum Vayyar::RFSource,bool)
+0x5ba100	class passable_ptr<class ILFunction> __cdecl InternalTuneFrequencyCommand::Initialize(void)
+0x5ba160	NCOStartBandFrequencyInMHz
+0x5ba180	NCOBandWidthFrequencyInMHz
+0x5ba1a0	nco_policy
+0x5ba1b0	RegulationCenterFrequency_MHz
+0x5ba1d0	InternalTuneFrequencyCommand::AcquireModelResources
+0x5ba208	AnalogSynth
+0x5ba218	DigitalSynth1
+0x5ba228	DigitalSynth2
+0x5ba238	DigitalGainSeperation_Enable
+0x5ba258	TxLineupModuleName
+0x5ba270	PortStateCommand
+0x5ba290	0@>
+0x5ba510	tracePtr
+0x5ba520	Sequencer::AccessMemory
+0x5ba540	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Core\vCore\vCore.Shared\Sequencer.cpp
+0x5ba5a8	Sequencer::ReadTraces
+0x5ba5c0	log
+0x5ba5d0	checkErrors:  read/write collision detected
+0x5ba600	Sequencer::GetStatus
+0x5ba618	checkErrors:  callstack underrun detected
+0x5ba648	checkErrors: callstack overflow detected
+0x5ba678	checkErrors: RX digital lineup memory unit (RX_MIU) overflow
+0x5ba6b8	timeout
+0x5ba828	pt>
+0x5ba844	ADC0
+0x5ba84c	Off
+0x5ba850	DAC1
+0x5ba858	DAC2
+0x5ba860	class passable_ptr<class ILFunction> __cdecl OctopusModule::InitializeParametersFromOctopusInitTable(void)
+0x5ba8d0	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Core\vCore\vCore.Shared\OctopusModule.cpp
+0x5ba938	OctopusModule::InitializeParametersFromOctopusInitTable
+0x5ba970	class passable_ptr<class ILFunction> __cdecl OctopusModule::Initialize(void)
+0x5ba9c0	OctopusModule::AcquireDeviceResources
+0x5ba9f0	Config.TX_en = 0x%4X
+0x5baa08	Config.TX_DAC_N_FIFO_CNTL = 0x%4X
+0x5baa30	Config.TX_clear = 0x%4X
+0x5baa50	Config.TX_MR_StAddr1 = 0x%4X
+0x5baa70	Config.TX_MR_MaxCnt1 = 0x%4X
+0x5baa90	Config.TX_MR_StAddr2 = 0x%4X
+0x5baab0	Config.TX_MR_MaxCnt2 = 0x%4X
+0x5baad0	Config.TX_MR_Cfg = 0x%4X
+0x5baaf0	Config.TX_MR_CurCnt1 = 0x%4X
+0x5bab10	Config.TX_MR_CurCnt2 = 0x%4X
+0x5bab30	Config.TX_MR_InterpCnt = 0x%4X
+0x5bab58	Config.TX_MR_FixedVal = 0x%4X
+0x5bab78	Config.TX_FO_DDPhi1_hi = 0x%4X
+0x5baba0	Config.TX_FO_DDPhi1_lo = 0x%4X
+0x5babc8	Config.TX_FO_DPhi1_hi = 0x%4X
+0x5babe8	Config.TX_FO_DPhi1_lo = 0x%4X
+0x5bac08	Config.TX_FO_Phi1_hi = 0x%4X
+0x5bac28	Config.TX_FO_Phi1_lo = 0x%4X
+0x5bac48	Config.TX_FO_DDPhi2_hi = 0x%4X
+0x5bac70	Config.TX_FO_DDPhi2_lo = 0x%4X
+0x5bac98	Config.TX_FO_DPhi2_hi = 0x%4X
+0x5bacb8	Config.TX_FO_DPhi2_lo = 0x%4X
+0x5bacd8	Config.TX_FO_Phi2_hi = 0x%4X
+0x5bacf8	Config.TX_FO_Phi2_lo = 0x%4X
+0x5bad18	Config.TX_FO_cfg = 0x%4X
+0x5bad38	Config.TX_IQbal1_K_I_m = 0x%4X
+0x5bad60	Config.TX_IQbal1_K_I_0 = 0x%4X
+0x5bad88	Config.TX_IQbal1_K_I_p = 0x%4X
+0x5badb0	Config.TX_IQbal1_K_Q_m = 0x%4X
+0x5badd8	Config.TX_IQbal1_K_Q_0 = 0x%4X
+0x5bae00	Config.TX_IQbal1_K_Q_p = 0x%4X
+0x5bae28	Config.TX_IQbal1_DC_I = 0x%4X
+0x5bae48	Config.TX_IQbal1_DC_Q = 0x%4X
+0x5bae68	Config.TX_IQbal1_Bypass = 0x%4X
+0x5bae90	Config.TX_IQbal2_K_I_m = 0x%4X
+0x5baeb8	Config.TX_IQbal2_K_I_0 = 0x%4X
+0x5baee0	Config.TX_IQbal2_K_I_p = 0x%4X
+0x5baf08	Config.TX_IQbal2_K_Q_m = 0x%4X
+0x5baf30	Config.TX_IQbal2_K_Q_0 = 0x%4X
+0x5baf58	Config.TX_IQbal2_K_Q_p = 0x%4X
+0x5baf80	Config.TX_IQbal2_DC_I = 0x%4X
+0x5bafa0	Config.TX_IQbal2_DC_Q = 0x%4X
+0x5bafc0	Config.TX_IQbal2_Bypass = 0x%4X
+0x5bafe8	Config.TX_DACif1_ctrl = 0x%4X
+0x5bb008	Config.TX_DACif2_ctrl = 0x%4X
+0x5bb028	Config.TX_DAC1_timing = 0x%4X
+0x5bb048	Config.TX_DAC2_timing = 0x%4X
+0x5bb068	Config.TX_DAC_status = 0x%4X
+0x5bb088	Config.TX_lat_measure_cnt = 0x%4X
+0x5bb0b0	Config.TX_lat_measure = 0x%4X
+0x5bb0d0	Config.TX_deb_nibble_sel_lo = 0x%4X
+0x5bb0f8	Config.TX_deb_nibble_sel_hi = 0x%4X
+0x5bb120	Config.RX_clear = 0x%4X
+0x5bb140	Config.RX_Chain_en = 0x%4X
+0x5bb160	Config.RX_ADC_N_FIFO_CNTL = 0x%4X
+0x5bb188	Config.RX_ADSR_Rel_dly = 0x%4X
+0x5bb1b0	Config.RX_ADSR_N_smpl_hi = 0x%4X
+0x5bb1d8	Config.RX_ADSR_N_smpl_lo = 0x%4X
+0x5bb200	Config.RX_ADC0_timing = 0x%4X
+0x5bb220	Config.RX_ADCW_timing = 0x%4X
+0x5bb240	Config.RX_ADC_status = 0x%4X
+0x5bb260	Config.RX_ser_padding_lo = 0x%4X
+0x5bb288	Config.RX_ser_padding_hi = 0x%4X
+0x5bb2b0	Config.RX_ADSR_Recording_st = 0x%4X
+0x5bb2d8	Config.RX_lat_measure_cnt = 0x%4X
+0x5bb300	Config.RX_lat_measure = 0x%4X
+0x5bb320	Config.RX_CIC_N = 0x%4X
+0x5bb340	Config.RX_CIC_Sign = 0x%4X
+0x5bb360	Config.RX_CIC_ShR = 0x%4X
+0x5bb380	Config.RX_ADF_ADalpha = 0x%4X
+0x5bb3a0	Config.RX_SU_Active_str_15_0 = 0x%4X
+0x5bb3c8	Config.RX_SU_Active_str_23_16 = 0x%4X
+0x5bb3f0	Config.RX_SU_Overflow = 0x%4X
+0x5bb410	Config.RX_HBF_M = 0x%4X
+0x5bb430	Config.RX_HBF_K1 = 0x%4X
+0x5bb450	Config.RX_HBF_K3 = 0x%4X
+0x5bb470	Config.RX_HBF_K5 = 0x%4X
+0x5bb490	Config.RX_HBF_K7 = 0x%4X
+0x5bb4b0	Config.RX_HBF_K9 = 0x%4X
+0x5bb4d0	Config.RX_HBF_K11 = 0x%4X
+0x5bb4f0	Config.RX_MIU_StartAddr_hi = 0x%4X
+0x5bb518	Config.RX_MIU_StartAddr_lo = 0x%4X
+0x5bb540	Config.RX_MIU_AddrInc_hi = 0x%4X
+0x5bb568	Config.RX_MIU_AddrInc_lo = 0x%4X
+0x5bb590	Config.RX_MIU_AddrOffset_hi = 0x%4X
+0x5bb5b8	Config.RX_MIU_AddrOffset_lo = 0x%4X
+0x5bb5e0	Config.RX_MIU_CurAddr_hi = 0x%4X
+0x5bb608	Config.RX_MIU_CurAddr_lo = 0x%4X
+0x5bb630	Config.RX_MIU_Mode = 0x%4X
+0x5bb650	Config.RX_MIU_Shift = 0x%4X
+0x5bb670	Config.RX_MIU_Num_of_active_stream = 0x%4X
+0x5bb6a0	Config.RX_MIU_Overflow = 0x%4X
+0x5bb6c8	Config.RX_MIU_PowerAccum_high_0 = 0x%4X
+0x5bb6f8	Config.RX_MIU_PowerAccum_high_1 = 0x%4X
+0x5bb728	Config.RX_MIU_PowerAccum_high_2 = 0x%4X
+0x5bb758	Config.RX_MIU_PowerAccum_high_3 = 0x%4X
+0x5bb788	Config.RX_MIU_PowerAccum_high_4 = 0x%4X
+0x5bb7b8	Config.RX_MIU_PowerAccum_high_5 = 0x%4X
+0x5bb7e8	Config.RX_MIU_PowerAccum_high_6 = 0x%4X
+0x5bb818	Config.RX_MIU_PowerAccum_high_7 = 0x%4X
+0x5bb848	Config.RX_MIU_PowerAccum_high_8 = 0x%4X
+0x5bb878	Config.RX_MIU_PowerAccum_high_9 = 0x%4X
+0x5bb8a8	Config.RX_MIU_PowerAccum_high_10 = 0x%4X
+0x5bb8d8	Config.RX_MIU_PowerAccum_high_11 = 0x%4X
+0x5bb908	Config.RX_MIU_PowerAccum_high_12 = 0x%4X
+0x5bb938	Config.RX_MIU_PowerAccum_high_13 = 0x%4X
+0x5bb968	Config.RX_MIU_PowerAccum_high_14 = 0x%4X
+0x5bb998	Config.RX_MIU_PowerAccum_high_15 = 0x%4X
+0x5bb9c8	Config.RX_MIU_PowerAccum_high_16 = 0x%4X
+0x5bb9f8	Config.RX_MIU_PowerAccum_high_17 = 0x%4X
+0x5bba28	Config.RX_MIU_PowerAccum_high_18 = 0x%4X
+0x5bba58	Config.RX_MIU_PowerAccum_high_19 = 0x%4X
+0x5bba88	Config.RX_MIU_PowerAccum_high_20 = 0x%4X
+0x5bbab8	Config.RX_MIU_PowerAccum_high_21 = 0x%4X
+0x5bbae8	Config.RX_MIU_PowerAccum_high_22 = 0x%4X
+0x5bbb18	Config.RX_MIU_PowerAccum_high_23 = 0x%4X
+0x5bbb48	Config.RX_MIU_PowerAccum_medium_0 = 0x%4X
+0x5bbb78	Config.RX_MIU_PowerAccum_medium_1 = 0x%4X
+0x5bbba8	Config.RX_MIU_PowerAccum_medium_2 = 0x%4X
+0x5bbbd8	Config.RX_MIU_PowerAccum_medium_3 = 0x%4X
+0x5bbc08	Config.RX_MIU_PowerAccum_medium_4 = 0x%4X
+0x5bbc38	Config.RX_MIU_PowerAccum_medium_5 = 0x%4X
+0x5bbc68	Config.RX_MIU_PowerAccum_medium_6 = 0x%4X
+0x5bbc98	Config.RX_MIU_PowerAccum_medium_7 = 0x%4X
+0x5bbcc8	Config.RX_MIU_PowerAccum_medium_8 = 0x%4X
+0x5bbcf8	Config.RX_MIU_PowerAccum_medium_9 = 0x%4X
+0x5bbd28	Config.RX_MIU_PowerAccum_medium_10 = 0x%4X
+0x5bbd58	Config.RX_MIU_PowerAccum_medium_11 = 0x%4X
+0x5bbd88	Config.RX_MIU_PowerAccum_medium_12 = 0x%4X
+0x5bbdb8	Config.RX_MIU_PowerAccum_medium_13 = 0x%4X
+0x5bbde8	Config.RX_MIU_PowerAccum_medium_14 = 0x%4X
+0x5bbe18	Config.RX_MIU_PowerAccum_medium_15 = 0x%4X
+0x5bbe48	Config.RX_MIU_PowerAccum_medium_16 = 0x%4X
+0x5bbe78	Config.RX_MIU_PowerAccum_medium_17 = 0x%4X
+0x5bbea8	Config.RX_MIU_PowerAccum_medium_18 = 0x%4X
+0x5bbed8	Config.RX_MIU_PowerAccum_medium_19 = 0x%4X
+0x5bbf08	Config.RX_MIU_PowerAccum_medium_20 = 0x%4X
+0x5bbf38	Config.RX_MIU_PowerAccum_medium_21 = 0x%4X
+0x5bbf68	Config.RX_MIU_PowerAccum_medium_22 = 0x%4X
+0x5bbf98	Config.RX_MIU_PowerAccum_medium_23 = 0x%4X
+0x5bbfc8	Config.RX_MIU_PowerAccum_low_0 = 0x%4X
+0x5bbff8	Config.RX_MIU_PowerAccum_low_1 = 0x%4X
+0x5bc028	Config.RX_MIU_PowerAccum_low_2 = 0x%4X
+0x5bc058	Config.RX_MIU_PowerAccum_low_3 = 0x%4X
+0x5bc088	Config.RX_MIU_PowerAccum_low_4 = 0x%4X
+0x5bc0b8	Config.RX_MIU_PowerAccum_low_5 = 0x%4X
+0x5bc0e8	Config.RX_MIU_PowerAccum_low_6 = 0x%4X
+0x5bc118	Config.RX_MIU_PowerAccum_low_7 = 0x%4X
+0x5bc148	Config.RX_MIU_PowerAccum_low_8 = 0x%4X
+0x5bc178	Config.RX_MIU_PowerAccum_low_9 = 0x%4X
+0x5bc1a8	Config.RX_MIU_PowerAccum_low_10 = 0x%4X
+0x5bc1d8	Config.RX_MIU_PowerAccum_low_11 = 0x%4X
+0x5bc208	Config.RX_MIU_PowerAccum_low_12 = 0x%4X
+0x5bc238	Config.RX_MIU_PowerAccum_low_13 = 0x%4X
+0x5bc268	Config.RX_MIU_PowerAccum_low_14 = 0x%4X
+0x5bc298	Config.RX_MIU_PowerAccum_low_15 = 0x%4X
+0x5bc2c8	Config.RX_MIU_PowerAccum_low_16 = 0x%4X
+0x5bc2f8	Config.RX_MIU_PowerAccum_low_17 = 0x%4X
+0x5bc328	Config.RX_MIU_PowerAccum_low_18 = 0x%4X
+0x5bc358	Config.RX_MIU_PowerAccum_low_19 = 0x%4X
+0x5bc388	Config.RX_MIU_PowerAccum_low_20 = 0x%4X
+0x5bc3b8	Config.RX_MIU_PowerAccum_low_21 = 0x%4X
+0x5bc3e8	Config.RX_MIU_PowerAccum_low_22 = 0x%4X
+0x5bc418	Config.RX_MIU_PowerAccum_low_23 = 0x%4X
+0x5bc448	Config.RX_MEM_block0 = 0x%4X
+0x5bc468	Config.RX_MEM_block1 = 0x%4X
+0x5bc488	Config.RX_MEM_block2 = 0x%4X
+0x5bc4a8	Config.RX_MEM_block3 = 0x%4X
+0x5bc4c8	Config.RX_deb_nibble_sel_lo = 0x%4X
+0x5bc4f0	Config.RX_deb_nibble_sel_hi = 0x%4X
+0x5bc518	Config.RF_latch_timetorise = 0x%4X
+0x5bc540	Config.RF_latch_timetofall = 0x%4X
+0x5bc568	Config.RF_latch_timetogap = 0x%4X
+0x5bc590	Config.RF_status = 0x%4X
+0x5bc5b0	Config.RF1_data_rd = 0x%4X
+0x5bc5d0	Config.RF2_data_rd = 0x%4X
+0x5bc5f0	Config.RF_apb_access = 0x%4X
+0x5bc610	Config.RF_apb_access_clear = 0x%4X
+0x5bc638	Config.rxmem_ind_rd_addr_lo = 0x%4X
+0x5bc660	Config.rxmem_ind_rd_addr_hi = 0x%4X
+0x5bc688	Config.rxmem_ind_rd_data = 0x%4X
+0x5bc6b0	Config.GLUE_address_msb = 0x%4X
+0x5bc6d8	Config.GLUE_address = 0x%4X
+0x5bc6f8	Config.GPIO_out_write_lo = 0x%4X
+0x5bc720	Config.GPIO_out_write_hi = 0x%4X
+0x5bc748	Config.GPIO_read = 0x%4X
+0x5bc768	Config.GPIO_dir = 0x%4X
+0x5bc788	Config.PLL_control_reset_enable = 0x%4X
+0x5bc7b8	Config.PLL_control_data0 = 0x%4X
+0x5bc7e0	Config.PLL_control_data1 = 0x%4X
+0x5bc808	Config.PLL_control_data2 = 0x%4X
+0x5bc830	Config.PLL_control_data3 = 0x%4X
+0x5bc858	Config.PLL_control_data4 = 0x%4X
+0x5bc880	Config.PLL_control_data5 = 0x%4X
+0x5bc8a8	Config.PLL_control_data6 = 0x%4X
+0x5bc8d0	Config.PLL_control_data7 = 0x%4X
+0x5bc8f8	Config.PLL_control_calibration = 0x%4X
+0x5bc928	Config.PLL_control_status = 0x%4X
+0x5bc950	Config.ADC0_control_enable_and_selects = 0x%4X
+0x5bc988	Config.ADCW_control_enable_and_selects = 0x%4X
+0x5bc9c0	Config.DAC1_control_enable_and_control = 0x%4X
+0x5bc9f8	Config.DAC2_control_enable_and_control = 0x%4X
+0x5bca30	Config.CLKS_N_RST_CTRL = 0x%4X
+0x5bca58	Config.PADS_DS = 0x%4X
+0x5bca78	Config.MISC = 0x%4X
+0x5bca90	Config.Scratch_Pad0 = 0x%4X
+0x5bcab0	Config.Scratch_Pad1 = 0x%4X
+0x5bcad0	Config.Scratch_Pad2 = 0x%4X
+0x5bcaf0	Config.Scratch_Pad3 = 0x%4X
+0x5bcb10	Config.Scratch_Pad4 = 0x%4X
+0x5bcb30	Config.Scratch_Pad5 = 0x%4X
+0x5bcb50	Config.Scratch_Pad6 = 0x%4X
+0x5bcb70	Config.Scratch_Pad7 = 0x%4X
+0x5bcb90	Config.Scratch_Pad8 = 0x%4X
+0x5bcbb0	Config.Scratch_Pad9 = 0x%4X
+0x5bcbd0	Config.Scratch_Pad10 = 0x%4X
+0x5bcbf0	Config.Scratch_Pad11 = 0x%4X
+0x5bcc10	Config.Scratch_Pad12 = 0x%4X
+0x5bcc30	Config.Scratch_Pad13 = 0x%4X
+0x5bcc50	Config.Scratch_Pad14 = 0x%4X
+0x5bcc70	Config.Scratch_Pad15 = 0x%4X
+0x5bcc90	Config.CFG_deb_nibble_sel_lo = 0x%4X
+0x5bccb8	Config.CFG_deb_nibble_sel_mi = 0x%4X
+0x5bcce0	Config.CFG_deb_nibble_sel_hi = 0x%4X
+0x5bcd08	Config.DEB_control = 0x%4X
+0x5bcd28	Config.DEB_control2 = 0x%4X
+0x5bcd48	Config.DEB_src_nibble_sel_lo = 0x%4X
+0x5bcd70	Config.DEB_src_nibble_sel_hi = 0x%4X
+0x5bcd98	Config.DEB_write_ptr_lo = 0x%4X
+0x5bcdc0	Config.DEB_write_ptr_hi = 0x%4X
+0x5bcde8	Config.DEB_trig_mask0 = 0x%4X
+0x5bce08	Config.DEB_trig_mask1 = 0x%4X
+0x5bce28	Config.DEB_trig_mask2 = 0x%4X
+0x5bce48	Config.DEB_trig_mask3 = 0x%4X
+0x5bce68	Config.DEB_trig_mask4 = 0x%4X
+0x5bce88	Config.DEB_trig_mask5 = 0x%4X
+0x5bcea8	Config.DEB_trig_mask6 = 0x%4X
+0x5bcec8	Config.DEB_trig_mask7 = 0x%4X
+0x5bcee8	Config.DEB_trig_mask8 = 0x%4X
+0x5bcf08	Config.DEB_trig_mask9 = 0x%4X
+0x5bcf28	Config.DEB_trigger_timestamp_lo = 0x%4X
+0x5bcf58	Config.DEB_trigger_timestamp_mi = 0x%4X
+0x5bcf88	Config.DEB_trigger_timestamp_hi = 0x%4X
+0x5bcfb8	Config.DEB_mux_ctrl_lo = 0x%4X
+0x5bcfe0	Config.DEB_mux_ctrl_hi = 0x%4X
+0x5bd008	Config.CLK_scope_ctrl = 0x%4X
+0x5bd028	Config.DEB_trig_comp0 = 0x%4X
+0x5bd048	Config.DEB_trig_comp1 = 0x%4X
+0x5bd068	Config.DEB_trig_comp2 = 0x%4X
+0x5bd088	Config.DEB_trig_comp3 = 0x%4X
+0x5bd0a8	Config.DEB_trig_comp4 = 0x%4X
+0x5bd0c8	Config.DEB_trig_comp5 = 0x%4X
+0x5bd0e8	Config.DEB_trig_comp6 = 0x%4X
+0x5bd108	Config.DEB_trig_comp7 = 0x%4X
+0x5bd128	Config.DEB_trig_comp8 = 0x%4X
+0x5bd148	Config.DEB_trig_comp9 = 0x%4X
+0x5bd168	Config.DEB_pin_nibble_sel_lo = 0x%4X
+0x5bd190	Config.DEB_pin_nibble_sel_hi = 0x%4X
+0x5bd1b8	Config.ChipID = 0x%4X
+0x5bd1d0	Config.ChipRevision = 0x%4X
+0x5bd1f0	Config.scope_data_out_lo = 0x%4X
+0x5bd218	Config.scope_data_out_mi = 0x%4X
+0x5bd240	Config.scope_data_out_hi = 0x%4X
+0x5bd268	Config.Seq_ctrl = 0x%4X
+0x5bd288	Config.SEQ_clear = 0x%4X
+0x5bd2a8	Config.SEQ_status = 0x%4X
+0x5bd2c8	Config.SEQ_prog_counter = 0x%4X
+0x5bd2f0	Config.SEQ_wait_counter_lo = 0x%4X
+0x5bd318	Config.SEQ_wait_counter_hi = 0x%4X
+0x5bd340	Config.SEQ_SRC_base_addr_hi = 0x%4X
+0x5bd368	Config.SEQ_SRC_base_addr_lo = 0x%4X
+0x5bd390	Config.SEQ_DST_base_addr_hi = 0x%4X
+0x5bd3b8	Config.SEQ_DST_base_addr_lo = 0x%4X
+0x5bd3e0	Config.SEQ_condition_en_reg_hi = 0x%4X
+0x5bd410	Config.SEQ_condition_en_reg_lo = 0x%4X
+0x5bd440	Config.SEQ_condition_inv_reg_hi = 0x%4X
+0x5bd470	Config.SEQ_condition_inv_reg_lo = 0x%4X
+0x5bd4a0	Config.SEQ_condition_status_lo = 0x%4X
+0x5bd4d0	Config.SEQ_condition_status_hi = 0x%4X
+0x5bd500	Config.SEQ_serdes = 0x%4X
+0x5bd520	Config.SEQ_stack_ptr = 0x%4X
+0x5bd540	Config.SEQ_stack_addr0 = 0x%4X
+0x5bd568	Config.SEQ_stack_addr1 = 0x%4X
+0x5bd590	Config.SEQ_stack_addr2 = 0x%4X
+0x5bd5b8	Config.SEQ_stack_addr3 = 0x%4X
+0x5bd5e0	Config.SEQ_stack_addr4 = 0x%4X
+0x5bd608	Config.SEQ_stack_addr5 = 0x%4X
+0x5bd630	Config.SEQ_stack_addr6 = 0x%4X
+0x5bd658	Config.SEQ_stack_addr7 = 0x%4X
+0x5bd680	Config.SEQ_stack_addr8 = 0x%4X
+0x5bd6a8	Config.SEQ_stack_addr9 = 0x%4X
+0x5bd6d0	Config.SEQ_stack_addr10 = 0x%4X
+0x5bd6f8	Config.SEQ_stack_addr11 = 0x%4X
+0x5bd720	Config.SEQ_stack_addr12 = 0x%4X
+0x5bd748	Config.SEQ_stack_addr13 = 0x%4X
+0x5bd770	Config.SEQ_stack_addr14 = 0x%4X
+0x5bd798	Config.SEQ_stack_addr15 = 0x%4X
+0x5bd7c0	Config.Timer_ctrl1 = 0x%4X
+0x5bd7e0	Config.Timer_ctrl2 = 0x%4X
+0x5bd800	Config.Timer_ctrl3 = 0x%4X
+0x5bd820	Config.Timer_ctrl4 = 0x%4X
+0x5bd840	Config.Timer_curr_hi = 0x%4X
+0x5bd860	Config.Timer_curr_mid = 0x%4X
+0x5bd880	Config.Timer_curr_lo = 0x%4X
+0x5bd8a0	Config.Timer_latch1_hi = 0x%4X
+0x5bd8c8	Config.Timer_latch1_mid = 0x%4X
+0x5bd8f0	Config.Timer_latch1_lo = 0x%4X
+0x5bd918	Config.Timer_latch2_hi = 0x%4X
+0x5bd940	Config.Timer_latch2_mid = 0x%4X
+0x5bd968	Config.Timer_latch2_lo = 0x%4X
+0x5bd990	Config.Timer_comp1_hi = 0x%4X
+0x5bd9b0	Config.Timer_comp1_mid = 0x%4X
+0x5bd9d8	Config.Timer_comp1_lo = 0x%4X
+0x5bd9f8	Config.Timer_comp2_hi = 0x%4X
+0x5bda18	Config.Timer_comp2_mid = 0x%4X
+0x5bda40	Config.Timer_comp2_lo = 0x%4X
+0x5bda60	Config.Timer_status = 0x%4X
+0x5bda80	Config.PERI_count1_value = 0x%4X
+0x5bdaa8	Config.PERI_count1_ctrl = 0x%4X
+0x5bdad0	Config.PERI_count1_comp = 0x%4X
+0x5bdaf8	Config.PERI_count2_value = 0x%4X
+0x5bdb20	Config.PERI_count2_ctrl = 0x%4X
+0x5bdb48	Config.PERI_count2_comp = 0x%4X
+0x5bdb70	Config.PERI_condition_value = 0x%4X
+0x5bdb98	Config.PERI_bitmask = 0x%4X
+0x5bdbb8	Config.PERI_threshold = 0x%4X
+0x5bdbd8	Config.PERI_handshake_write = 0x%4X
+0x5bdc00	Config.PERI_handshake_read = 0x%4X
+0x5bdc28	Config.DEBUG_been_there = 0x%4X
+0x5bdc50	Config.DEBUG_flags = 0x%4X
+0x5bdc70	Config.SEQ_deb_nibble_sel_lo = 0x%4X
+0x5bdc98	Config.SEQ_deb_nibble_sel_hi = 0x%4X
+0x5bdcc0	SerDes.PCS_CFG_W = 0x%4X
+0x5bdce0	SerDes.SER_REGW_0 = 0x%4X
+0x5bdd00	SerDes.SER_REGW_1 = 0x%4X
+0x5bdd20	SerDes.SER_REGW_2 = 0x%4X
+0x5bdd40	SerDes.SER_REGW_3 = 0x%4X
+0x5bdd60	SerDes.SER_REGR = 0x%4X
+0x5bdd80	SerDes.DES_REGW_0 = 0x%4X
+0x5bdda0	SerDes.DES_REGW_1 = 0x%4X
+0x5bddc0	SerDes.DES_REGR = 0x%4X
+0x5bdde0	SerDes.ELB_CFG_1_W = 0x%4X
+0x5bde00	SerDes.ELB_CFG_2_W = 0x%4X
+0x5bde20	SerDes.ELB_LOCK_R = 0x%4X
+0x5bde40	SerDes.ELB_PRBS_ERROR_LANE_0 = 0x%4X
+0x5bde68	SerDes.ELB_PRBS_ERROR_LANE_1 = 0x%4X
+0x5bde90	SerDes.ELB_PRBS_ERROR_LANE_2 = 0x%4X
+0x5bdeb8	SerDes.ELB_PRBS_ERROR_LANE_3 = 0x%4X
+0x5bdee0	SerDes.ELB_PRBS_ERROR_LANE_4 = 0x%4X
+0x5bdf08	SerDes.ELB_PRBS_ERROR_LANE_5 = 0x%4X
+0x5bdf30	SerDes.ELB_PRBS_ERROR_LANE_6 = 0x%4X
+0x5bdf58	SerDes.ELB_PRBS_ERROR_LANE_7 = 0x%4X
+0x5bdf80	SerDes.ELB_CFG_4 = 0x%4X
+0x5bdfa0	SerDes.ENC_8B10B_CFG1_W = 0x%4X
+0x5bdfc8	SerDes.ENC_8B10B_CFG2_W = 0x%4X
+0x5bdff0	SerDes.DEC_8B10B_CONFIG_W = 0x%4X
+0x5be018	SerDes.DEC_8B10B_INVALID_CODEWORD_LANE_0 = 0x%4X
+0x5be050	SerDes.DEC_8B10B_INVALID_CODEWORD_LANE_1 = 0x%4X
+0x5be088	SerDes.DEC_8B10B_INVALID_CODEWORD_LANE_2 = 0x%4X
+0x5be0c0	SerDes.DEC_8B10B_INVALID_CODEWORD_LANE_3 = 0x%4X
+0x5be0f8	SerDes.DEC_8B10B_INVALID_CODEWORD_LANE_4 = 0x%4X
+0x5be130	SerDes.DEC_8B10B_INVALID_CODEWORD_LANE_5 = 0x%4X
+0x5be168	SerDes.DEC_8B10B_INVALID_CODEWORD_LANE_6 = 0x%4X
+0x5be1a0	SerDes.DEC_8B10B_INVALID_CODEWORD_LANE_7 = 0x%4X
+0x5be1d8	SerDes.DEC_8B10B_FREEZE_W = 0x%4X
+0x5be200	SerDes.DEC_8B10B_SYNC1_W = 0x%4X
+0x5be228	SerDes.DEC_8B10B_SYNC2_W = 0x%4X
+0x5be250	SerDes.OUT_OF_SYNC_WINDOW_W = 0x%4X
+0x5be278	SerDes.DEC_8B10B_STATUS_R = 0x%4X
+0x5be2a0	SerDes.DEC_8B10B_COUNTER_CLEAR_W = 0x%4X
+0x5be2d0	SerDes.SF_GEN_W = 0x%4X
+0x5be2f0	SerDes.SF_GEN_R = 0x%4X
+0x5be310	SerDes.SF_REC_W = 0x%4X
+0x5be330	SerDes.SF_REC_R = 0x%4X
+0x5be350	SerDes.ILB_W = 0x%4X
+0x5be368	SerDes.ILB_R = 0x%4X
+0x5be380	SerDes.ILB_PRBS_ERROR = 0x%4X
+0x5be3a0	SerDes.ILB_CFG_W = 0x%4X
+0x5be3c0	SerDes.CLK_DIV_W = 0x%4X
+0x5be3e0	SerDes.FPGA_REF_CLK_BUF_CONFIG = 0x%4X
+0x5be410	RF1.TR0_TR_CFG = 0x%4X
+0x5be430	RF1.TR0_TR_BIAS = 0x%4X
+0x5be450	RF1.TR0_TR_GAIN = 0x%4X
+0x5be470	RF1.TR0_TR_STATE = 0x%4X
+0x5be490	RF1.TR0_TR_STATUS = 0x%4X
+0x5be4b0	RF1.TR1_TR_CFG = 0x%4X
+0x5be4d0	RF1.TR1_TR_BIAS = 0x%4X
+0x5be4f0	RF1.TR1_TR_GAIN = 0x%4X
+0x5be510	RF1.TR1_TR_STATE = 0x%4X
+0x5be530	RF1.TR1_TR_STATUS = 0x%4X
+0x5be550	RF1.TR2_TR_CFG = 0x%4X
+0x5be570	RF1.TR2_TR_BIAS = 0x%4X
+0x5be590	RF1.TR2_TR_GAIN = 0x%4X
+0x5be5b0	RF1.TR2_TR_STATE = 0x%4X
+0x5be5d0	RF1.TR2_TR_STATUS = 0x%4X
+0x5be5f0	RF1.TR3_TR_CFG = 0x%4X
+0x5be610	RF1.TR3_TR_BIAS = 0x%4X
+0x5be630	RF1.TR3_TR_GAIN = 0x%4X
+0x5be650	RF1.TR3_TR_STATE = 0x%4X
+0x5be670	RF1.TR3_TR_STATUS = 0x%4X
+0x5be690	RF1.TR4_TR_CFG = 0x%4X
+0x5be6b0	RF1.TR4_TR_BIAS = 0x%4X
+0x5be6d0	RF1.TR4_TR_GAIN = 0x%4X
+0x5be6f0	RF1.TR4_TR_STATE = 0x%4X
+0x5be710	RF1.TR4_TR_STATUS = 0x%4X
+0x5be730	RF1.TR5_TR_CFG = 0x%4X
+0x5be750	RF1.TR5_TR_BIAS = 0x%4X
+0x5be770	RF1.TR5_TR_GAIN = 0x%4X
+0x5be790	RF1.TR5_TR_STATE = 0x%4X
+0x5be7b0	RF1.TR5_TR_STATUS = 0x%4X
+0x5be7d0	RF1.TR6_TR_CFG = 0x%4X
+0x5be7f0	RF1.TR6_TR_BIAS = 0x%4X
+0x5be810	RF1.TR6_TR_GAIN = 0x%4X
+0x5be830	RF1.TR6_TR_STATE = 0x%4X
+0x5be850	RF1.TR6_TR_STATUS = 0x%4X
+0x5be870	RF1.TR7_TR_CFG = 0x%4X
+0x5be890	RF1.TR7_TR_BIAS = 0x%4X
+0x5be8b0	RF1.TR7_TR_GAIN = 0x%4X
+0x5be8d0	RF1.TR7_TR_STATE = 0x%4X
+0x5be8f0	RF1.TR7_TR_STATUS = 0x%4X
+0x5be910	RF1.TR8_TR_CFG = 0x%4X
+0x5be930	RF1.TR8_TR_BIAS = 0x%4X
+0x5be950	RF1.TR8_TR_GAIN = 0x%4X
+0x5be970	RF1.TR8_TR_STATE = 0x%4X
+0x5be990	RF1.TR8_TR_STATUS = 0x%4X
+0x5be9b0	RF1.TR9_TR_CFG = 0x%4X
+0x5be9d0	RF1.TR9_TR_BIAS = 0x%4X
+0x5be9f0	RF1.TR9_TR_GAIN = 0x%4X
+0x5bea10	RF1.TR9_TR_STATE = 0x%4X
+0x5bea30	RF1.TR9_TR_STATUS = 0x%4X
+0x5bea50	RF1.TR10_TR_CFG = 0x%4X
+0x5bea70	RF1.TR10_TR_BIAS = 0x%4X
+0x5bea90	RF1.TR10_TR_GAIN = 0x%4X
+0x5beab0	RF1.TR10_TR_STATE = 0x%4X
+0x5bead0	RF1.TR10_TR_STATUS = 0x%4X
+0x5beaf0	RF1.TR11_TR_CFG = 0x%4X
+0x5beb10	RF1.TR11_TR_BIAS = 0x%4X
+0x5beb30	RF1.TR11_TR_GAIN = 0x%4X
+0x5beb50	RF1.TR11_TR_STATE = 0x%4X
+0x5beb70	RF1.TR11_TR_STATUS = 0x%4X
+0x5beb90	RF1.PLL1_CFG0_PLL_CFG0 = 0x%4X
+0x5bebb8	RF1.PLL1_CFG0_PLL_DIG_RST = 0x%4X
+0x5bebe0	RF1.PLL1_CFG0_PLL_SD_L = 0x%4X
+0x5bec08	RF1.PLL1_CFG0_PLL_SD_H = 0x%4X
+0x5bec30	RF1.PLL1_CFG0_PLL_STATUS0 = 0x%4X
+0x5bec58	RF1.PLL1_CFG1_PLL_DIV = 0x%4X
+0x5bec78	RF1.PLL1_CFG1_PLL_CFG1 = 0x%4X
+0x5beca0	RF1.PLL1_CFG1_PLL_VCOCAL = 0x%4X
+0x5becc8	RF1.PLL1_CFG1_PLL_TMUX = 0x%4X
+0x5becf0	RF1.PLL1_CFG1_PLL_STATUS1 = 0x%4X
+0x5bed18	RF1.LOGEN_RF1RF2_LOGEN_CFG = 0x%4X
+0x5bed40	RF1.LOGEN_RF1RF2_LPF_CFG = 0x%4X
+0x5bed68	RF1.LOGEN_RF1RF2_DAC_REF = 0x%4X
+0x5bed90	RF1.LOGEN_RF1RF2_LOGEN_STATUS = 0x%4X
+0x5bedb8	RF1.LONET_RF1RF2_LONET_RF1_CFG0 = 0x%4X
+0x5bede8	RF1.LONET_RF1RF2_LONET_RF1_CFG1 = 0x%4X
+0x5bee18	RF1.LONET_RF1RF2_LONET_RF2_CFG0 = 0x%4X
+0x5bee48	RF1.LONET_RF1RF2_LONET_RF2_CFG1 = 0x%4X
+0x5bee78	RF1.LONET_RF1RF2_LONET_STATUS = 0x%4X
+0x5beea0	RF1.BIAS1_CFG0_LONET_BIAS = 0x%4X
+0x5beec8	RF1.BIAS1_CFG0_BIAS_CTRL0 = 0x%4X
+0x5beef0	RF1.BIAS1_CFG0_BIAS_CTRL1 = 0x%4X
+0x5bef18	RF1.BIAS1_CFG0_BIAS_CTRL2 = 0x%4X
+0x5bef40	RF1.BIAS1_CFG0_BIAS_STATUS = 0x%4X
+0x5bef68	RF1.BIAS1_CFG1_BIAS_TX_EN = 0x%4X
+0x5bef90	RF1.BIAS1_CFG1_BIAS_RX_EN = 0x%4X
+0x5befb8	RF1.BIAS1_CFG1_LONET_CFG1 = 0x%4X
+0x5befe0	RF1.BIAS1_CFG1_LONET_CFG2 = 0x%4X
+0x5bf008	RF1.BIAS1_CFG1_BIAS_STATUS = 0x%4X
+0x5bf030	RF1.MULTICAST1_TR_CFG = 0x%4X
+0x5bf050	RF1.MULTICAST1_TR_BIAS = 0x%4X
+0x5bf078	RF1.MULTICAST1_TR_GAIN = 0x%4X
+0x5bf0a0	RF1.MULTICAST1_TR_STATE = 0x%4X
+0x5bf0c8	RF1.MULTICAST1_TR_STATUS = 0x%4X
+0x5bf0f0	RF1.MULTICAST_MASK1_MC_MASK_0_15 = 0x%4X
+0x5bf120	RF1.MULTICAST_MASK1_MC_MASK_16_31 = 0x%4X
+0x5bf150	RF1.MULTICAST_MASK1_MC_MASK_32_37 = 0x%4X
+0x5bf180	RF1.MULTICAST_MASK1_MC_MASK_48_61 = 0x%4X
+0x5bf1b0	RF1.MULTICAST_MASK2_MC_MASK_0_15 = 0x%4X
+0x5bf1e0	RF1.MULTICAST_MASK2_MC_MASK_16_31 = 0x%4X
+0x5bf210	RF1.MULTICAST_MASK2_MC_MASK_32_37 = 0x%4X
+0x5bf240	RF1.MULTICAST_MASK2_MC_MASK_48_61 = 0x%4X
+0x5bf270	RF2.TR12_TR_CFG = 0x%4X
+0x5bf290	RF2.TR12_TR_BIAS = 0x%4X
+0x5bf2b0	RF2.TR12_TR_GAIN = 0x%4X
+0x5bf2d0	RF2.TR12_TR_STATE = 0x%4X
+0x5bf2f0	RF2.TR12_TR_STATUS = 0x%4X
+0x5bf310	RF2.TR13_TR_CFG = 0x%4X
+0x5bf330	RF2.TR13_TR_BIAS = 0x%4X
+0x5bf350	RF2.TR13_TR_GAIN = 0x%4X
+0x5bf370	RF2.TR13_TR_STATE = 0x%4X
+0x5bf390	RF2.TR13_TR_STATUS = 0x%4X
+0x5bf3b0	RF2.TR14_TR_CFG = 0x%4X
+0x5bf3d0	RF2.TR14_TR_BIAS = 0x%4X
+0x5bf3f0	RF2.TR14_TR_GAIN = 0x%4X
+0x5bf410	RF2.TR14_TR_STATE = 0x%4X
+0x5bf430	RF2.TR14_TR_STATUS = 0x%4X
+0x5bf450	RF2.TR15_TR_CFG = 0x%4X
+0x5bf470	RF2.TR15_TR_BIAS = 0x%4X
+0x5bf490	RF2.TR15_TR_GAIN = 0x%4X
+0x5bf4b0	RF2.TR15_TR_STATE = 0x%4X
+0x5bf4d0	RF2.TR15_TR_STATUS = 0x%4X
+0x5bf4f0	RF2.TR16_TR_CFG = 0x%4X
+0x5bf510	RF2.TR16_TR_BIAS = 0x%4X
+0x5bf530	RF2.TR16_TR_GAIN = 0x%4X
+0x5bf550	RF2.TR16_TR_STATE = 0x%4X
+0x5bf570	RF2.TR16_TR_STATUS = 0x%4X
+0x5bf590	RF2.TR17_TR_CFG = 0x%4X
+0x5bf5b0	RF2.TR17_TR_BIAS = 0x%4X
+0x5bf5d0	RF2.TR17_TR_GAIN = 0x%4X
+0x5bf5f0	RF2.TR17_TR_STATE = 0x%4X
+0x5bf610	RF2.TR17_TR_STATUS = 0x%4X
+0x5bf630	RF2.TR18_TR_CFG = 0x%4X
+0x5bf650	RF2.TR18_TR_BIAS = 0x%4X
+0x5bf670	RF2.TR18_TR_GAIN = 0x%4X
+0x5bf690	RF2.TR18_TR_STATE = 0x%4X
+0x5bf6b0	RF2.TR18_TR_STATUS = 0x%4X
+0x5bf6d0	RF2.TR19_TR_CFG = 0x%4X
+0x5bf6f0	RF2.TR19_TR_BIAS = 0x%4X
+0x5bf710	RF2.TR19_TR_GAIN = 0x%4X
+0x5bf730	RF2.TR19_TR_STATE = 0x%4X
+0x5bf750	RF2.TR19_TR_STATUS = 0x%4X
+0x5bf770	RF2.TR20_TR_CFG = 0x%4X
+0x5bf790	RF2.TR20_TR_BIAS = 0x%4X
+0x5bf7b0	RF2.TR20_TR_GAIN = 0x%4X
+0x5bf7d0	RF2.TR20_TR_STATE = 0x%4X
+0x5bf7f0	RF2.TR20_TR_STATUS = 0x%4X
+0x5bf810	RF2.TR21_TR_CFG = 0x%4X
+0x5bf830	RF2.TR21_TR_BIAS = 0x%4X
+0x5bf850	RF2.TR21_TR_GAIN = 0x%4X
+0x5bf870	RF2.TR21_TR_STATE = 0x%4X
+0x5bf890	RF2.TR21_TR_STATUS = 0x%4X
+0x5bf8b0	RF2.TR22_TR_CFG = 0x%4X
+0x5bf8d0	RF2.TR22_TR_BIAS = 0x%4X
+0x5bf8f0	RF2.TR22_TR_GAIN = 0x%4X
+0x5bf910	RF2.TR22_TR_STATE = 0x%4X
+0x5bf930	RF2.TR22_TR_STATUS = 0x%4X
+0x5bf950	RF2.TR23_CFG = 0x%4X
+0x5bf968	RF2.TR23_BIAS = 0x%4X
+0x5bf980	RF2.TR23_GAIN = 0x%4X
+0x5bf998	RF2.TR23_STATE = 0x%4X
+0x5bf9b8	RF2.TR23_STATUS = 0x%4X
+0x5bf9d8	RF2.CFG0_PLL_CFG0 = 0x%4X
+0x5bf9f8	RF2.CFG0_PLL_DIG_RST = 0x%4X
+0x5bfa18	RF2.CFG0_PLL_SD_L = 0x%4X
+0x5bfa38	RF2.CFG0_PLL_SD_H = 0x%4X
+0x5bfa58	RF2.CFG0_PLL_STATUS0 = 0x%4X
+0x5bfa78	RF2.CFG1_PLL_DIV = 0x%4X
+0x5bfa98	RF2.CFG1_PLL_CFG1 = 0x%4X
+0x5bfab8	RF2.CFG1_PLL_VCOCAL = 0x%4X
+0x5bfad8	RF2.CFG1_PLL_TMUX = 0x%4X
+0x5bfaf8	RF2.CFG1_PLL_STATUS1 = 0x%4X
+0x5bfb18	RF2.XO_RCCAL_XO_CFG0 = 0x%4X
+0x5bfb38	RF2.XO_RCCAL_XO_TUNING = 0x%4X
+0x5bfb60	RF2.XO_RCCAL_RCCAL = 0x%4X
+0x5bfb80	RF2.XO_RCCAL_BPSK = 0x%4X
+0x5bfba0	RF2.XO_RCCAL_XO_RCCAL_STATUS = 0x%4X
+0x5bfbc8	RF2.TMUX_TMUX_CTRL = 0x%4X
+0x5bfbe8	RF2.TMUX_AUX_CFG = 0x%4X
+0x5bfc08	RF2.TMUX_CHIP_VERSION = 0x%4X
+0x5bfc28	RF2.CFG0_LONET_BIAS = 0x%4X
+0x5bfc48	RF2.CFG0_BIAS_CTRL0 = 0x%4X
+0x5bfc68	RF2.CFG0_BIAS_CTRL1 = 0x%4X
+0x5bfc88	RF2.CFG0_BIAS_CTRL2 = 0x%4X
+0x5bfca8	RF2.CFG0_BIAS_STATUS = 0x%4X
+0x5bfcc8	RF2.CFG1_BIAS_TX_EN = 0x%4X
+0x5bfce8	RF2.CFG1_BIAS_RX_EN = 0x%4X
+0x5bfd08	RF2.CFG1_LONET_CFG1 = 0x%4X
+0x5bfd28	RF2.CFG1_LONET_CFG2 = 0x%4X
+0x5bfd48	RF2.CFG1_BIAS_STATUS = 0x%4X
+0x5bfd68	RF2.MULTICAST2_TR_CFG = 0x%4X
+0x5bfd88	RF2.MULTICAST2_TR_BIAS = 0x%4X
+0x5bfdb0	RF2.MULTICAST2_TR_GAIN = 0x%4X
+0x5bfdd8	RF2.MULTICAST2_TR_STATE = 0x%4X
+0x5bfe00	RF2.MULTICAST2_TR_STATUS = 0x%4X
+0x5bff28	0P@
+0x5bff40	@H=
+0x5bff50	MultiBandFrequencyRangeTable
+0x5bff70	 (StartFrequencyInMHz NUMERIC, EndFrequencyInMHz NUMERIC, TuneFrequencyCommandAppID TEXT, PRIMARY KEY (StartFrequencyInMHz))

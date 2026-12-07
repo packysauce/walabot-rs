@@ -1,0 +1,176 @@
+# Schema-relevant strings recovered from WalabotAPI.dll (SDK 1.2.2)
+# offsets are file offsets in WalabotAPI.dll (sha256 40b2b4e5...)
+# these are the vendor's embedded SQL / table-definition strings, NOT DB rows
+
+## GeneralParameters / profile params
+0x585690	ParamValue
+0x5856a0	ParamKey
+0x5856b0	GeneralParametersTable
+0x5856d0	Parameter
+0x5856e0	ConfigParameters
+
+## calibration keys (CalibrationBlockLib)
+0x5a7830	InitParamAddressAndValue
+0x5a7850	InitParamName
+0x5a7860	OctopusInitTable
+0x5a78f8	SetPortState
+0x5a7914	TxGain
+0x5a791c	RxGain
+0x5a79d8	cal_GetDebuggingData
+0x5a7a10	cal_DebuggingPrintingsPath
+0x5a7a80	void __cdecl CalibrationBlockLib::BuildSweepCalibration(int,enum Vayyar::RFSource,int,double,double,double,double,double,int,int,bool,int,int,int,int)
+0x5a7c58	cal_recordingTime_us
+0x5a7c70	cal_ncoTx_DynamicRangeTest
+0x5a7c90	cal_ncoRx
+0x5a7ca0	cal_cic_decimationFactor
+0x5a7cc0	ReferenceClockInGHz
+0x5a7cd8	cal_Nconstellation
+0x5a7cf0	cal_txPower
+0x5a7d00	cal_enableLoopback
+0x5a7d18	cal_txPort
+0x5a7d28	cal_rxPort
+0x5a7d48	cal_txGain
+0x5a7d58	cal_SanityCheck
+0x5a7d80	cal_ncoTx
+0x5a9570	c:\teamcity\buildagent\work\windows_custombranch\development\libraries\sequencer_compiler\ILParam.h
+0x5a9730	Freq, GainStep
+0x5a9740	PowerToGainStepTable
+0x5a9768	PLL_locked
+
+## DbProfileReader (profile param keys)
+0x5ac318	.AntennaToPortMappingTable
+0x5ac338	 (Antenna NUMERIC, Port NUMERIC, PRIMARY KEY(Antenna));
+0x5ac370	CREATE TABLE IF NOT EXISTS 
+0x5ac390	SELECT * FROM 
+0x5ac3c8	Vayyar::Recording::PortAntennaMapper::AddPorts
+0x5ac400	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Libraries\RecordingUtils\Impl\PortAntennaMapper.cpp
+0x5ac4b0	Vayyar::Recording::PortAntennaMapper::GetPortPairs
+0x5ac4e8	Vayyar::Recording::PortAntennaMapper::GetPortPairsWithRef
+0x5ac540	Vayyar::Recording::PortAntennaMapper::AddAntennas
+0x5ac578	Vayyar::Recording::PortAntennaMapper::GetAntennaPairs
+0x5ac5b0	Vayyar::Recording::PortAntennaMapper::GetAntennaPairsWithRef
+0x5ac5f0	Vayyar::Recording::PortAntennaMapper::GetGroupIndex
+0x5ac960	Vayyar::DbProfileReaderImpl::DbProfileReaderImpl
+0x5ac9a0	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Libraries\VayyarUtils\Impl\DbProfileReader.cpp
+0x5aca28	Vayyar::DbProfileReaderImpl::GetParameter
+0x5aca58	SamplingMode
+0x5aca68	antennaGroups
+0x5aca78	freqStartGHz
+0x5aca88	freqStopGHz
+0x5aca98	powerDBm
+0x5acaa4	rbwKHz
+0x5acab0	numSamples
+0x5acac0	sweepTimeUs
+0x5acad0	maxDelayUs
+0x5acae0	thresholdFactor
+0x5acaf0	timeDomainMethod
+0x5ace10	Vayyar::ProfileReaderImplHelper::GetRecordingProfile
+0x5ace50	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Libraries\VayyarUtils\Impl\ProfileReaderImplHelper.cpp
+0x5acec8	Vayyar::ProfileReaderImplHelper::GetProcessingProfile
+0x5acf30	Vayyar::ProfileReaderImplHelper::ParseTxRxGroups
+0x5ad208	Vayyar::ParameterLookupProfileReader::GetSamplingPolicy
+0x5ad240	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Libraries\VayyarUtils\Impl\ParameterLookupProfileReader.cpp
+
+## VirtualInstruments / globals / Database
+0x5b53a8	HWAddress
+0x5b53b4	Alias
+0x5b53c0	HWAddressAliasTable
+0x5b5540	InstrumentModelBuilderImpl::VerifyAliasIsABoardUid
+0x5b5578	InstrumentModelBuilderImpl::ResolveHwAddrAliases
+0x5b6500	.VirtualInstruments_TABLE (UID TEXT, Name TEXT, Capabilities TEXT, USB_UIDs TEXT, Status NUMERIC, ProcessID NUMERIC, PRIMARY KEY (UID))
+0x5b6588	.VirtualInstruments_TABLE
+0x5b65a8	DROP TABLE IF EXISTS 
+0x5b65c0	.VirtualInstruments_TABLE WHERE UID = @k0
+0x5b65f0	.VirtualInstruments_TABLE SET Name = @c0, Capabilities = @c1, USB_UIDs = @c2, Status = @c3, ProcessID = @c4 WHERE UID = @k0
+0x5b6670	UPDATE 
+0x5b6680	.VirtualInstruments_TABLE VALUES (@v0, @v1, @v2, @v3, @v4, @v5)
+0x5b66c0	INSERT OR IGNORE INTO 
+0x5b66d8	SELECT COUNT(*) FROM 
+0x5b66f0	.VirtualInstruments_TABLE WHERE instr(Capabilities, @v0) > 0
+0x5b6730	.VirtualInstruments_TABLE SET status = @c0, processId = @c1 WHERE UID = @k0
+0x5b67a8	Vayyar::Device::DbDeviceConfigReader::GetBoardAliasRecords
+
+## PLL_TABLE / Lbw / IqCalibration
+0x5b8408	PLL_TABLE
+0x5b8480	vcoSelect, capacitor
+0x5b8498	vcoSelect, capacitor, lbw
+0x5b84b8	Lbw_TABLE
+0x5b8530	LO_MHz
+0x5b8540	LO_MHz, kI0_1, kIm_1, kIp_1, kQ0_1, kQm_1, kQp_1, kI0_2, kIm_2, kIp_2, kQ0_2, kQm_2, kQp_2
+0x5b85a0	IqCalibration_TABLE
+0x5b8600	enableIqCalibration
+0x5b8648	selCap_pll0
+0x5b8658	selCap_pll1
+0x5b8688	lockdet_pll0
+0x5b8698	lockdet_pll1
+0x5b86a8	RFSource
+0x5b86b8	SynthMode
+0x5b87c8	RF1.PLL1_CFG0_PLL_CFG0
+0x5b87e0	RF2.PLL0_CFG0_PLL_CFG0
+0x5b87f8	RF2.PLL0_CFG1_PLL_CFG1
+0x5b8810	RF1.PLL1_CFG1_PLL_CFG1
+0x5b8828	RF1.PLL1_CFG1_PLL_VCOCAL
+0x5b8848	RF2.PLL0_CFG1_PLL_VCOCAL
+0x5b8870	class passable_ptr<class ILFunction> __cdecl OctopusAnalogSynthModule::InitializeParametersFromOctopusInitTable(void)
+
+## MultiBandFrequencyRangeTable
+0x5bff50	MultiBandFrequencyRangeTable
+0x5bff70	 (StartFrequencyInMHz NUMERIC, EndFrequencyInMHz NUMERIC, TuneFrequencyCommandAppID TEXT, PRIMARY KEY (StartFrequencyInMHz))
+0x5bfff0	 WHERE StartFrequencyInMHz = @k0
+0x5c0020	 SET EndFrequencyInMHz = @c0, TuneFrequencyCommandAppID = @c1 WHERE StartFrequencyInMHz = @k0
+0x5c0080	 VALUES(@v0, @v1, @v2)
+0x5c0b48	Parameter-less Initialize method of RXLineup command called
+0x5c0d20	class passable_ptr<class ILFunction> __cdecl OctopusRxLineupCommand::SetRecordingPorts(class Context &,class RecordObject &,class std::vector<int,class std::allocator<int> > &)
+
+## Gain tables (TxGain/RxGain per port)
+0x5c2050	txGainStep
+0x5c2060	txGainStep, paGain, drvGain
+0x5c2080	TxGain_TABLE
+0x5c20f8	TxPort
+0x5c2100	TxGainPerPort_TABLE
+0x5c2118	TxPort, Freq_start_GHz, Freq_stop_GHz,TxGain,Optional
+0x5c2150	GainPerPort_maxTxGainStep
+0x5c2170	GainPerPort_minTxGainStep
+0x5c2190	GainPerPort_txGainStep
+0x5c2220	class passable_ptr<class ILFunction> __cdecl TxGainCommand::Initialize(void)
+0x5c2270	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Core\vCore\vCore.Shared\TxGainCommand.cpp
+0x5c22d8	_Gain_
+0x5c22e0	_SetTxGainPerPort_Port_
+0x5c2318	GainPerPort_TxAnalogStabilizationTime_usec
+0x5c27a0	rxGainStep
+0x5c27b0	rxGainStep, rxGain, hiGain
+0x5c27d0	RxGain_TABLE
+0x5c2848	TxPort, RxPort
+0x5c2858	RxGainPerPort_TABLE
+0x5c2870	TxPort, RxPort, Freq_start_GHz, Freq_stop_GHz,RxGain
+0x5c28a8	GainPerPort_maxRxGainStep
+0x5c28c8	GainPerPort_minRxGainStep
+0x5c28e8	GainPerPort_rxGainStep
+0x5c2980	class passable_ptr<class ILFunction> __cdecl RxGainCommand::Initialize(void)
+
+## DatabaseTableGenerator (SQL fragments)
+0x5c3b28	 WHERE 
+0x5c3b38	 VALUES(
+0x5c3b68	PRIMARY KEY (
+0x5c3bc0	) UNION ALL SELECT * FROM(
+0x5c3be0	SELECT * FROM (
+0x5c3bf0	TableBase::LookupImp
+0x5c3c10	C:\TeamCity\buildAgent\work\Windows_CustomBranch\Development\Core\vCore\vCore.Shared\DatabaseTableGenerator.cpp
+
+## HWModules / Gpio / port mapping tables
+0x5c4f08	GpioModule
+0x5c4f18	OctopusAnalogSynthModule
+0x5c4f38	OctopusDigitalSynthModule
+0x5c4f58	OctopusInternalSynthModule
+0x5c4f90	ExternalSynthSTModule
+0x5c5ea0	SequencerCommandsTable
+0x5c5eb8	DeviceCommandsTable
+0x5c5ed0	 (AppID TEXT, Class TEXT, Interface TEXT, Params TEXT, Comment TEXT, PRIMARY KEY (AppID))
+0x5c5f30	 WHERE AppID = @k0 ORDER BY AppID
+0x5c5f60	 SET Class = @c0, Interface = @c1, Params = @c2, Comment = @c3 WHERE AppID = @k0
+0x5c5fb8	 VALUES(@v0, @v1, @v2, @v3, @v4)
+0x5c5fe0	 ORDER BY AppID
+0x5c60c8	HWModulesTable
+0x5c60e0	 (AppID TEXT, Class TEXT, Params TEXT, HWAddress TEXT, Comment TEXT, PRIMARY KEY (AppID))
+0x5c6140	 SET Class = @c0, Params = @c1, HWAddress = @c2, Comment = @c3 WHERE AppID = @k0
+0x5c6380	HWAddressFactory::GenerateHWAddress
