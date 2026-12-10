@@ -257,3 +257,35 @@ Windows VM + `sqlite3 globals.db .dump` (or run the blob under Wine with a stubb
 If that is unreachable, the schema here is already enough to start authoring `config/` types; only
 the **values** (profile row numbers, GPIO HW addresses, PLL register settings, calibration trims)
 block a full reconstruction, and those are the `needs-rockem` M0.1 step.
+
+---
+
+## Real values (from `fixtures/inventory/db/vMaker18.db`, 104 keys)
+
+The register-level layer, transcribed from the shipped device DB. This is what
+`crates/config` types and `crates/dsp` consumes — not a guess.
+
+| group | keys and values |
+| --- | --- |
+| chirp | `chirp_subBand_Mhz=160`, `chirp_txRate_Mhzus=10`, `chirp_rxRate_Mhzus=10`, `chirp_minNco_Mhz=-230`, `chirp_maxNco_Mhz=-40`, `chirp_samplesPrefixGuard=13`, `chirp_samplesSuffixGuard=13` |
+| clock | `ReferenceClockInGHz=0.08`, `DigitalPllCloclInMhz=640`, `PllStabilizationTimeInUs=10` |
+| gain | `GainPerPort_txGainStep=2`, `txGainStep` range 0–14, `rxGainStep=3`, range 0–11, `GainPerPort_DigitalGainTableRange_dB=40`, step 1 dB |
+| calibration | `cal_ncoTx=20`, `cal_ncoRx=0.32`, `cal_txPower=10`, `cal_rxPower=11`, `cal_txPort=22`, `cal_rxPort=23`, `cal_recordingTime_us=9.375`, `cal_cic_decimationFactor=25` |
+| analog | `IF_rolloff=0.6`, `IF_tolerance=0.7`, `freqZeroAttInMhz=6000`, `RBW_Mhz_min=10e-6`, `RBW_Mhz_max=8` |
+| profiles | `SupportedProfiles=Imaging;Sensor;SensorNarrow;ImagingSmallPairs;Tracker;WideBand` |
+| timing | `WriteStrobeCycles_Normal=5`, `ReadStrobeCycles_Normal=11`, `WriteSetupCycles_Normal=5`, `ReadSetupCycles_Normal=6`, `Write2ReadTurnaroundCycles_Normal=1` |
+| board | `SupportedBoardType=vMaker18`, `SupportedOS=Windows;Android;Linux`, `ControllerNumAddressLines=21`, `ControllerNumChipSelects=2` |
+
+Per-profile numbers live in `ConfigParameters` (55 rows), keyed `<Profile>_<param>`:
+`Sensor_freqStartGHz=6.3`, `Sensor_freqStopGHz=8.0`, `Sensor_rbwKHz=70`,
+`SensorNarrow_SamplingMode=FAST_STEP_CW`, `Imaging_thresholdFactor=0.02`,
+`ImagingSmallPairs_numSamples=101`, `WideBand_freqStartGHz=3.3`,
+`Tracker_freqStopGHz=8.0`. Full dump: `fixtures/inventory/db/vMaker18.db`,
+table `ConfigParameters`.
+
+## Vendor library under emulation
+
+`tools/vendor-harness/` runs the armhf `.so` on any machine (no Pi, no device):
+`Init` OK, `SetSettingsFolder` OK, `GetStatus` → `STATUS_INITIALIZED`,
+`ConnectAny` → *"No available devices have been found"*. See that directory's README for
+what it does and does not buy.
