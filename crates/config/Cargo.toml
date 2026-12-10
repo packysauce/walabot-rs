@@ -4,3 +4,7 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
+# The only new dependency. `bundled` compiles SQLite from source so there is no
+# system libsqlite3 to link against; `default-features = false` drops rusqlite's
+# own default feature set (which would pull a wasm-oriented FFI).
+rusqlite = { version = "0.43", default-features = false, features = ["bundled"] }
